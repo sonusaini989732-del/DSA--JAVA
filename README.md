@@ -18,6 +18,7 @@
 | [0739-daily-temperatures](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0739-daily-temperatures) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3477-fruits-into-baskets-ii](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -54,6 +55,7 @@
 | [0258-add-digits](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0844-backspace-string-compare) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/3477-fruits-into-baskets-ii) |
 ## Number Theory
@@ -144,6 +146,7 @@
 | [0739-daily-temperatures](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/2390-removing-stars-from-a-string) |
 ## Linked List
 |  |
@@ -172,6 +175,7 @@
 | [0225-implement-stack-using-queues](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0933-number-of-recent-calls) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Data Stream
 |  |
 | ------- |
