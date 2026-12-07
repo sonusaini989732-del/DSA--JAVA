@@ -11,6 +11,7 @@
 | [0075-sort-colors](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0162-find-peak-element) |
+| [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
 | [0496-next-greater-element-i](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -38,6 +39,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Math
 |  |
@@ -128,6 +130,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0567-permutation-in-string) |
 ## Quicksort
 |  |
@@ -176,6 +179,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
 | [0933-number-of-recent-calls](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Data Stream
@@ -186,4 +190,12 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0560-subarray-sum-equals-k) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
