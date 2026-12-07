@@ -92,6 +92,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -117,6 +118,7 @@
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0844-backspace-string-compare) |
@@ -198,4 +200,12 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0239-sliding-window-maximum) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
