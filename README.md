@@ -70,6 +70,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0496-next-greater-element-i](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0567-permutation-in-string) |
@@ -86,6 +87,7 @@
 | [0027-remove-element](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0344-reverse-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0844-backspace-string-compare) |
@@ -159,11 +161,13 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sonusaini989732-del/DSA--JAVA/tree/master/0142-linked-list-cycle-ii) |
 ## Design
 |  |
 | ------- |
